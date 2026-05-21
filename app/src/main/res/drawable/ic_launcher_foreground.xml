@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central Glowing Core Star (Radius 12, 9, 5 at 54,54) -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="M 54,42 a 12,12 0 1,1 0,24 a 12,12 0 1,1 0,-24" />
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M 54,45 a 9,9 0 1,1 0,18 a 9,9 0 1,1 0,-18" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,49 a 5,5 0 1,1 0,10 a 5,5 0 1,1 0,-10" />
+
+    <!-- Keplerian Orbit Ellipse Loop 1 (Tilted West-East) -->
+    <path
+        android:pathData="M18,54 C18,34 90,34 90,54 C90,74 18,74 18,54 Z"
+        android:strokeColor="#00D2FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Keplerian Orbit Ellipse Loop 2 (Tilted Northeast-Southwest) -->
+    <path
+        android:pathData="M28,28 C42,14 94,66 80,80 C66,94 14,42 28,28 Z"
+        android:strokeColor="#22FFCE"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+        
+    <!-- Satellite Planet (Radius 4 at 32,32) -->
+    <path
+        android:fillColor="#22FFCE"
+        android:pathData="M 32,28 a 4,4 0 1,1 0,8 a 4,4 0 1,1 0,-8" />
+
+    <!-- Satellite Moon (Radius 3 at 78,50) -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M 78,47 a 3,3 0 1,1 0,6 a 3,3 0 1,1 0,-6" />
+
+</vector>

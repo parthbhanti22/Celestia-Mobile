@@ -1,0 +1,6 @@
+{
+  "name": "Celestia Mobile",
+  "description": "High-performance astrophysics simulation and theoretical physics codex app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
